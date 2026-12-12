@@ -1,5 +1,6 @@
 Enlace de Asana:
-
+https://app.asana.com/1/1190875799539250/project/1219797516040626/timeline/1219797747560963 
 Enlace de Jira:
-
+https://unifranz-team-koz2h5p6.atlassian.net/jira/software/projects/SCRUM/boards/1?sprintStarted=true&filter=&groupBy=none 
 Enlace de GitHab:
+https://github.com/eatenaizethbelenvargasra-droid/GimMutatio_Proyecto_Integrador_hito5 
